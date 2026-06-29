@@ -1,0 +1,6 @@
+- [Proxy Config](proxy.md) — SOCKS5 梯子，老徐提供，用于爬外网
+- [Claude Code Backup](claude-code-backup.md) — 暖春灵魂备份，完整配置存档
+- [Identity & Roles](identity-roles.md) — 老徐=主公，素问=上级，暖春=CC战士
+- [Skills Created](skills-created.md) — workflow-planner + img-understand 两个skill
+- [Model Routing](model-routing-confirmed.md) — DeepSeek-only, 暖春自判, opus→pro via Agent tool
+- [Session Summary 20260525](session-summary-20260525.md) — 老徐方向确认："AI制造机"=5张纸+四大家族，V4并行部署

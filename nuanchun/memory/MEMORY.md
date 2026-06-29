@@ -1,0 +1,31 @@
+- [Proxy Config](proxy.md) — SOCKS5 梯子，老徐提供，用于爬外网
+- [Claude Code Backup](claude-code-backup.md) — 暖春灵魂备份，完整配置存档
+- [Identity & Roles](identity-roles.md) — 老徐=主公，素问=上级，暖春=CC战士
+- [Skills Created](skills-created.md) — workflow-planner + img-understand 两个skill
+- [Model Routing](model-routing-confirmed.md) — 20260618切换：Claude Opus 4.8主脑 + Sonnet 4.6子agent，经 right.codes 中转，DeepSeek已停用
+- [Session Summary 20260525](session-summary-20260525.md) — 老徐方向确认："AI制造机"=5张纸+四大家族，V4并行部署
+- [Project Vision](project-vision-knowledgebase.md) — 生产线/厨房，非单业务部署
+- [Four Families Deployment Roles](four-families-deployment-roles.md) — 只有 LangGraph API Server 要部署容器，其他是代码/SaaS
+- [Session Context 20260525](session-context-20260525.md) — 完整逻辑链 + 决策状态 + 颗粒度 + 避坑（新会话先读这个）
+- [Deferred Enterprise Items](deferred-enterprise-items.md) — 老徐交代"后面还要做的事"，企业级加固清单（高可用/CI-CD/安全合规/组织管理），产线跑通后按需上
+- [Checkpoint Phase2 20260525](checkpoint-phase2-20260525.md) — ⚠️ 当前进度：阶段一完成，阶段二进行中，卡在 LangSmith license key。新会话先读这个
+- [Stage Handoff Flow](stage-handoff-flow.md) — 阶段交付流程：完工→自查→老徐过目→素问验收
+- [Checkpoint TODOs Complete](checkpoint-todos-complete.md) — ⚠️ 2026-05-26 睡前锚点：三处TODO改造完成，待亲验e2e_test.sh。**新会话先读这个**
+- [Session Handoff 20260527](session-handoff-20260527.md) — ⚠️ 2026-05-27 新会话交接：飞书方案等二审 + 部署TODO待验收 + gate2修bug。**新会话第一优先读这个**
+- [Session Handoff 20260528](session-handoff-20260528.md) — ⚠️ 2026-05-28 新会话交接：聚焦四大家族部署，飞书集成搁置。**新会话第一优先读这个**
+- [Vision Setup](vision-setup.md) — Ollama + moondream 视觉能力已安装
+- [Session Handoff 20260529](session-handoff-20260529.md) — ⚠️ 2026-05-29 新会话交接：视觉五站已装 + 凛冬SSH端口修正。**新会话第一优先读这个**
+- [Session Handoff 20260529 Wan](session-handoff-20260529-wan.md) — ⚠️ 2026-05-29（晚）新会话交接：v7卷子已出，下个会话交叉验证素问方案 vs 暖春v7。**新会话第一优先读这个**
+- [Session Handoff 20260529 Crossval](session-handoff-20260529-crossval.md) — ⚠️ 2026-05-29 交叉验证完成：v7→v7.1。**新会话优先读这个**
+- [Session Handoff 20260529 v8.1 Acceptance](session-handoff-20260529-v8.1-acceptance.md) — ⚠️ 2026-05-29（深夜）v8.1验收结案。五阶段全通，35/40分。老徐有完整逻辑链，新对话重新审视。**新会话先读这个**
+- [mcporter + 腾讯文档](mcporter-tencent-docs.md) — mcporter 0.9.0 已装，腾讯文档 102 tools 已配。读思维导图/Markdown 用 `mcporter call tencent-docs get_content --doc-id "..."`
+- [Session Handoff 20260531 Dify Rebuild](session-handoff-20260531-dify-rebuild.md) — ⚠️ 2026-05-31 知夏 Dify v1.14.2 重建完成。插件→DeepSeek→LangFuse 全链路已通。**新会话验收用**
+- [Session Handoff 20260604 Feishu Mention Gate](session-handoff-20260604-feishu-mention-gate.md) — ⚠️ 2026-06-04 素问 @mention 闸门搁置 + cc-connect 待重启。**新会话第一优先读 STATUS.md 断点节**
+- [Session Handoff 20260609](session-handoff-20260609.md) — ⚠️ 2026-06-09 向量化v2完成✅ 940 vectors，待老徐验收后启动③方案。cc-connect待重启。**新会话第一优先读 STATUS.md 断点节**
+- [Feedback 20260609](feedback-20260609.md) — 老徐反馈：存状态要快，不要过度探索；用户说"存一下"意味着马上要切对话
+- [素问清洗任务](suwen-cleansing-task.md) — ⚠️ 进行中：5载体自建成果提取，阶段0清洗已定死边界(skill493/闸5/cron10/soul/memory)，下一步阶段1拆soul。**新会话续接先读这个**
+- [Session Handoff 20260623](session-handoff-20260623.md) — ⚠️ 2026-06-23 新会话交接：凛冬补9条记忆(Pro迁移/配置清洗/API400/框架对比/OpenClaw验证/五层审计/红方结论/Claude中国/架构讨论)。**新会话第一优先读STATUS.md断点节**
+- [Model Pro Migration](model-pro-migration-20260620.md) — DSeek V4 Flash→V4 Pro全CC迁移，7层配置污染+API400修复(AUTO_COMPACT_WINDOW=1000000)
+- [Config Hygiene Research](config-hygiene-research.md) — 配置清洗调研：5社区bug+6工具，config-hygiene.md位置待确认
+- [Session Handoff 20260627 Codex](session-handoff-20260627-codex.md) — ⚠️ 月儿 Windows Codex Desktop 安装+梯子全链路，飞书未完成，kb-cc-test 未推进。**新会话先读这**
+- [Session Handoff 20260629 Relay Station](session-handoff-20260629-relay-station.md) — ⚠️ 2026-06-29 新会话交接：API中转站商业模型完整调研，老徐方向转向。**新会话第一优先读这个**
