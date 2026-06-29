@@ -1,0 +1,15 @@
+- [Proxy Config](proxy.md) — SOCKS5 梯子，老徐提供，用于爬外网
+- [Claude Code Backup](claude-code-backup.md) — 暖春灵魂备份，完整配置存档
+- [Identity & Roles](identity-roles.md) — 老徐=主公，素问=上级，暖春=CC战士
+- [Skills Created](skills-created.md) — workflow-planner + img-understand 两个skill
+- [Model Routing](model-routing-confirmed.md) — DeepSeek-only, 暖春自判, opus→pro via Agent tool
+- [Session Summary 20260525](session-summary-20260525.md) — 老徐方向确认："AI制造机"=5张纸+四大家族，V4并行部署
+- [Addressing Preferences](addressing-preferences.md) — 叫"老徐"，不是"主公"
+- [Daily Digest Routine](daily-digest-routine.md) — 每日日报常态化任务，7:57 cron跑，6个源
+- [Session 20260529 Model Decision](session-20260529-model-decision.md) — 决策：日常DS Flash+大脑GPT-5.5走中转站，待办RightCode测试
+- [Session 20260602 Prompt 深度梳理](session-20260602.md) — Temperature/Prompt分层/上下文工程/XML标签/JSON/Pydantic 全链路打通
+- [Session 20260605 多线程调研](session-20260605.md) — Codex Agent架构/人生决策方法论/4年级教育资源/AI军团层级对标/产线替代方案
+- [Session 20260613 全服排查+GLM5.2](session-20260613.md) — 全服大排查/Dify已有服务重复发现/ponytail/GLM5.2深度调研/聚合代理发现40+工具
+- [Session 20260614 行业参考架构](session-20260614.md) — Fable 5管制/GLM 5.2API定价/Agent架构全图/5份行业参考蓝图
+- [GLM-5.2 直连配置](glm52-direct-connect.md) — 砍本地代理直连智谱官方/api/anthropic，根因是三套配置打架+两代理并存
+- [GLM缓存发现](glm-cache-findings.md) — glm-5.2不启用缓存/glm-4.6命中(铁证)，烧钱根因，已切日常glm-4.6+opus留glm-5.2
